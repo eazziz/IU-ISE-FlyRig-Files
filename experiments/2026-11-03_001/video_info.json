@@ -1,0 +1,36 @@
+{
+  "experiment_id": "2026-11-03_001",
+  "video_filename": "2026-11-03_001.mp4",
+  "sha256": "15cf01844875da7bd1cd6ef435ac9a71ee3ae4bba586c3f86d9bfa55ab50a675",
+  "codec": "h264",
+  "width": 1920,
+  "height": 1080,
+  "container": "mov,mp4,m4a,3gp,3g2,mj2",
+  "container_duration_seconds": 9.9685,
+  "container_average_fps": 29.894166624868337,
+  "size_bytes": 2226826,
+  "timestamp_source": "video_presentation_timestamps",
+  "timing": {
+    "frame_count": 298,
+    "first_frame_ms": 0.0,
+    "last_frame_ms": 9935.0,
+    "duration_seconds": 9.935,
+    "average_fps": 29.894,
+    "median_frame_interval_ms": 33.0,
+    "min_frame_interval_ms": 31.0,
+    "max_frame_interval_ms": 67.0,
+    "gap_threshold_ms": 49.5,
+    "out_of_order_frames": 0,
+    "gap_count": 1,
+    "estimated_missing_frames": 1,
+    "gaps": [
+      {
+        "after_frame": 235,
+        "before_frame": 236,
+        "at_ms": 7828.0,
+        "gap_ms": 67.0,
+        "estimated_missing_frames": 1
+      }
+    ]
+  }
+}
