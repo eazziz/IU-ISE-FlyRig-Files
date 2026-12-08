@@ -1,0 +1,6 @@
+{
+  "Camera": "FaceTime HD Camera (2C0E:82E3)",
+  "Requested FPS": "30",
+  "Actual camera settings": "{\"aspectRatio\":1.7777777777777777,\"deviceId\":\"84cb80d2f34981e43e51528836909958a3c2cbc47f9511c6dbfcbfcf8d6c7d99\",\"frameRate\":30,\"groupId\":\"1a4fb2e72254c2d1b431332e187fe76231c552fa7c0834ffc777a85ffc310963\",\"height\":1080,\"resizeMode\":\"none\",\"width\":1920}",
+  "FlyRig version": "1.8.0-beta.1"
+}
