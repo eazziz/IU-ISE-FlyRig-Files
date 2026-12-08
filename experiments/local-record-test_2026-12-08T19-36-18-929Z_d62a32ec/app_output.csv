@@ -1,0 +1,9 @@
+Base filename,local-record-test
+Time (sec),LED1,LED2,LED3,LED4,Amplitude,Frequency,Pulse width,Odor_L,Odor_R
+end
+
+Metadata
+"Camera","FaceTime HD Camera (2C0E:82E3)"
+"Requested FPS","30"
+"Actual camera settings","{""aspectRatio"":1.7777777777777777,""deviceId"":""84cb80d2f34981e43e51528836909958a3c2cbc47f9511c6dbfcbfcf8d6c7d99"",""frameRate"":30,""groupId"":""e10af4394e57e218bcadb6cd09550a5d421265627a1aebdf42dbd5323e003ee8"",""height"":1080,""resizeMode"":""none"",""width"":1920}"
+"FlyRig version","1.8.0-beta.2"
