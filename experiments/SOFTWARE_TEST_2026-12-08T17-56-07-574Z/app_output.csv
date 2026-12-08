@@ -1,0 +1,9 @@
+Base filename,test.with/slashes
+Time (sec),LED1,LED2,LED3,LED4,Amplitude,Frequency,Pulse width,Odor_L,Odor_R
+end
+
+Metadata
+"Camera","fake_device_0"
+"Requested FPS","30"
+"Actual camera settings","{""aspectRatio"":1.7777777777777777,""deviceId"":""763ac771f0a711b0f35e8260f30a66e00b2eefbb783589437e0b42a0ac1c1f47"",""exposureMode"":""manual"",""exposureTime"":50,""focusDistance"":50,""focusMode"":""manual"",""frameRate"":20,""groupId"":""557bad4f3f29ac830e7ed2b092c83308e92190b6a12a46f0c28dde2add9bc4dd"",""height"":1080,""pan"":100,""resizeMode"":""none"",""tilt"":100,""width"":1920,""zoom"":100}"
+"FlyRig version","1.8.0-beta.1"

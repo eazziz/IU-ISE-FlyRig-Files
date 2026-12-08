@@ -1,0 +1,10 @@
+{
+  "experimentId": "SOFTWARE_TEST_2026-12-08T17-56-07-574Z",
+  "filename": "video.mp4",
+  "bytes": 92329,
+  "startedAt": "2026-12-08T17:54:47.947Z",
+  "durationMs": 2003,
+  "frameTimestampSource": "Browser video preview callbacks; not hardware exposure timestamps or a guaranteed encoded-frame index",
+  "commandLogSource": "Software command requests while controller ready; not hardware acknowledgements",
+  "test": true
+}
